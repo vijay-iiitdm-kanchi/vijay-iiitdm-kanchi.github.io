@@ -27,7 +27,7 @@ A working introduction to data science for engineering students — building fro
 | 7 | Regression |[Lecture](/files/cs3006/regression.html) | Available |
 | 8 | K-means clustering | [Lecture](/files/cs3006/kmeans.html) | Available |
 | 9 | Support Vector Machine (SVM) | [Lecture](/files/cs3006/svm.html) | Available |
-| 10 | Principal Component Analysis (PCA)| — | Coming soon |
+| 10 | Principal Component Analysis (PCA)| [Lecture](/files/cs3006/pca.html) | Available |
 
 ---
 

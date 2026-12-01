@@ -24,10 +24,11 @@ A working introduction to data science for engineering students — building fro
 | 4 | pandas: Tabular Data & Cleaning |[Interactive lecture](/files/cs3006/pandas.html) | Available |
 | 5 | Descriptive Statistics, Visualisation & Exploratory Analysis | [Interactive lecture](/files/cs3006/descriptive_statistics.html) | Available |
 | 6 | Probability & Inferential Statistics | [Lecture](/files/cs3006/inferential_statistics.html) | Available |
-| 7 | Regression |[Lecture](/files/cs3006/regression.html) | Available |
-| 8 | K-means clustering | [Lecture](/files/cs3006/kmeans.html) | Available |
-| 9 | Support Vector Machine (SVM) | [Lecture](/files/cs3006/svm.html) | Available |
-| 10 | Principal Component Analysis (PCA)| [Lecture](/files/cs3006/pca.html) | Available |
+| 7 | Categorical Encoding Techniques | [Interactive lecture](/files/cs3006/encoding.html) | Available |
+| 8 | Regression |[Lecture](/files/cs3006/regression.html) | Available |
+| 9 | K-means clustering | [Lecture](/files/cs3006/kmeans.html) | Available |
+| 10 | Support Vector Machine (SVM) | [Lecture](/files/cs3006/svm.html) | Available |
+| 11 | Principal Component Analysis (PCA)| [Lecture](/files/cs3006/pca.html) | Available |
 
 ---
 
